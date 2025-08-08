@@ -1,0 +1,18 @@
+{
+  "name": "product-api-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API tests for DummyJSON Product API using Cypress and TypeScript",
+  "scripts": {
+    "test": "./run-cypress-clean.sh run",
+    "cy:open": "./run-cypress-clean.sh open"
+  },
+  "devDependencies": {
+    "@cypress/grep": "^4.1.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.5.1",
+    "cypress": "^13.13.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}
